@@ -153,7 +153,7 @@ PYTHONPATH=. pytest backend/tests/test_api.py -v
 
 ## ✦ Author & Engineering Credits
 
-**Naman Kashyap**
+**Naman**
 - 🐙 GitHub: [@temp-pie1207](https://github.com/temp-pie1207)
 - 🌐 Portfolios: [Echo Verse](https://naman-portfolio-theta.vercel.app) • [Davies Editorial](https://davies-ten.vercel.app)
 - 💻 LeetCode: [Naman_1207](https://leetcode.com/u/Naman_1207/)
